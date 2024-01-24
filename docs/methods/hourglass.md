@@ -4,7 +4,7 @@
 
 The most important method of the lib. It syncs the time using the Arduino STD lib micros().
 
-```{c++}
+```c++
   hourglass.sync();
 ```
 
@@ -15,7 +15,7 @@ Call this just before any other methods or, in fast loops, just at the beginning
 
 Get the elapsed time. Default is seconds.
 
-```{c++}
+```c++
   double seconds = hourglass.elapsed(); // or hourglass.elapsed('s');
   double minutes = hourglass.elapsed('m');
   double hours = hourglass.elapsed('h');
@@ -27,7 +27,7 @@ Get the elapsed time. Default is seconds.
 
 Reset (or set) the time. Default is zero.
 
-```{c++}
+```c++
   hourglass.reset();   // zero
   hourglass.reset(1);   // set to 1 second
   hourglass.reset(1, 's');   // set to 1 second
@@ -38,7 +38,7 @@ Reset (or set) the time. Default is zero.
 
 For a total customization, just do a time calculation using the defined macros:
 
-```{c++}
+```c++
   hourglass.reset(1*DAY + 2*HOUR + 30*MINUTE + 10*SECOND);
 
   // SECOND is just equal 1, so you can ommit
@@ -50,7 +50,7 @@ For a total customization, just do a time calculation using the defined macros:
 
 The default stream to be used in the print like methods. The default stream is Serial. Don't need to call this method in this case.
 
-```{c++}
+```c++
   String my_output;
   hourglass.setOutput(my_output);
 ```
@@ -62,7 +62,7 @@ Now, any print-like method will use my_output string and not Serial.
 
 Tool to print the values with unit to stream.
 
-```{c++}
+```c++
   hourglass.print(); // print time in seconds with "s" unit
   hourglass.print('m'); // print time in minutes with "m" unit
   hourglass.print('h'); // print time in minutes with "h" unit
@@ -71,7 +71,7 @@ Tool to print the values with unit to stream.
 
 print method has a special auto unit that selects the best representative unit for the value:
 
-```{c++}
+```c++
   hourglass.print('a'); // select the best unit based on the value.
 ```
 
@@ -85,7 +85,7 @@ Just call print with a newline. See print method.
 
 Print the value in a timestamp format.
 
-```{c++}
+```c++
   hourglass.timstamp();
 ```
 
@@ -104,7 +104,7 @@ Just call timestamp with a newline. See timestamp method.
 
 Info method prints the name with time. Or just the time when hourglass do not has a name.
 
-```{c++}
+```c++
   hourglass.info();
 ```
 

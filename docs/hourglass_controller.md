@@ -8,7 +8,7 @@ The primary use of this controller is to centralize all the hourglasses.
 
 To use the controller, you must include another file:
 
-```{c++}
+```c++
   #include <HourglassController.h>
 ```
 
@@ -16,7 +16,7 @@ HourglassController depends on Hourglass and will include that for you, so it's 
 
 The above include will instanciate an object for you for easy use:
 
-```{c++}
+```c++
   HourglassController Hourglasses;
 ```
 
@@ -24,13 +24,13 @@ The above include will instanciate an object for you for easy use:
 
 If the project needs 4 hourglasses:
 
-```{c++}
+```c++
   Hourglasses.create(4);  // Creates 4 hourglasses
 ```
 
 The above method is almost equivalent to:
 
-```{c++}
+```c++
   Hourglass h1;
   Hourglass h2;
   Hourglass h3;
@@ -50,7 +50,7 @@ To simplify the doc, the next sections assumes that you call Hourglasses.create(
 
 Include the "Base" alternative and instanciate yourself:
 
-```{c++}
+```c++
   #include <HourglassControllerBase.h>
 
   HourglassController hgc;
@@ -58,6 +58,6 @@ Include the "Base" alternative and instanciate yourself:
 
 Now you can use like:
 
-```{c++}
+```c++
   hgc.sync();
 ```

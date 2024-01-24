@@ -10,7 +10,7 @@ Then, you can use other hourglass methods to show or get your elapsed time.
 
 You could check the included example `01_Bare.ino`:
 
-```{c++}
+```c++
   /* Create one hourglass in the simplest usage */
   #include <Hourglass.h>
 
@@ -35,7 +35,7 @@ You could check the included example `01_Bare.ino`:
 
 The method `println()` is one of the extra tools of this library. If you want to get the value, use:
 
-```{c++}
+```c++
   double value = hourglass.elapsed();  // returns, by default, time in seconds as double;
 ```
 
@@ -45,6 +45,6 @@ The method `println()` is one of the extra tools of this library. If you want to
 
 A hourglass can be named. Some methods optionally use this.
 
-```{c++}
+```c++
   hourglass.name = "clock";
 ```

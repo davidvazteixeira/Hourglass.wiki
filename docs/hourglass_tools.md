@@ -2,7 +2,7 @@
 
 To use the tools, you must include another file:
 
-```{c++}
+```c++
   #include <HourglassTools.h>
 ```
 
@@ -10,7 +10,7 @@ HourglassTools depends on Hourglass and will include that for you, so it's usele
 
 The above include will instanciate an object for you for easy use:
 
-```{c++}
+```c++
   HourglassTools::Serial HourglassSerial;
 ```
 
@@ -18,7 +18,7 @@ The above include will instanciate an object for you for easy use:
 
 Include the "Base" alternative and instanciate yourself:
 
-```{c++}
+```c++
   #include <HourglassToolsBase.h>
 
   HourglassTools::Serial hgts;
@@ -26,6 +26,6 @@ Include the "Base" alternative and instanciate yourself:
 
 Now you can use like:
 
-```{c++}
+```c++
   hgts.reset(Hourglasses);
 ```

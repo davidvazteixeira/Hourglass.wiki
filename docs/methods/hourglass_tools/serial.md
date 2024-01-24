@@ -4,7 +4,7 @@
 
 A tool to use in serialEvent or inside a test with Serial.availble.
 
-```{c++}
+```c++
   HourglassSerial.reset(Hourglasses);
 ```
 

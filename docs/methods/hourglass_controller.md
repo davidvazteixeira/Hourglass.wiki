@@ -4,7 +4,7 @@
 
 Creates a hourglass (default is 1). Each hourglass has an ID.
 
-```{c++}
+```c++
   Hourglasses.create(4); // Create four in a row
   // IDS: 0, 1, 2 and 3
 ```
@@ -15,7 +15,7 @@ Creates a hourglass (default is 1). Each hourglass has an ID.
 
 Remove from memory the hourglass
 
-```{c++}
+```c++
   Hourglasses.remove(2); // removes the 3rd hourglass. Count starts from zero.
 ```
 
@@ -25,7 +25,7 @@ Remove from memory the hourglass
 
 Set the name of a hourglass;
 
-```{c++}
+```c++
   Hourglasses.serName(0, "clock1");
   Hourglasses.serName(1, "clock2");
 ```
@@ -34,13 +34,13 @@ Set the name of a hourglass;
 
 Sync all hourglasses in a row.
 
-```{c++}
+```c++
   Hourglasses.sync();
 ```
 
 It's the same as, without the controller:
 
-```{c++}
+```c++
   Hourglass h1;
   Hourglass h2;
   Hourglass h3;
@@ -58,7 +58,7 @@ It's the same as, without the controller:
 
 Get the elapsed time of a hourglass.
 
-```{c++}
+```c++
   double value = Hourglasses.elapsed(0); // get the first hourglass seconds
 ```
 
@@ -66,7 +66,7 @@ Get the elapsed time of a hourglass.
 
 Reset time by id. Default is zero.
 
-```{c++}
+```c++
   Hourglasses.reset(0, 10);   // reset hourglass 0 to 10 seconds
 ```
 
@@ -74,7 +74,7 @@ Reset time by id. Default is zero.
 
 Reset time by name. Default is zero.
 
-```{c++}
+```c++
   Hourglasses.reset("clock1", 10); // reset hourglass "clock1" to 10 seconds
 ```
 
@@ -82,7 +82,7 @@ Reset time by name. Default is zero.
 
 Set all hourglasses to some value. Default is zero
 
-```{c++}
+```c++
   Hourglasses.reset_all(10); // reset hourglasses 10 seconds
 ```
 
@@ -90,7 +90,7 @@ Set all hourglasses to some value. Default is zero
 
 print by id.
 
-```{c++}
+```c++
   Hourglasses.print(0);
 ```
 
@@ -102,7 +102,7 @@ Just call print with a newline. Check print method.
 
 print by name.
 
-```{c++}
+```c++
   Hourglasses.print("clock1");
 ```
 
@@ -116,7 +116,7 @@ print all hourglasses in columns (default) or in rows.
 
 call print method for each hourglass.
 
-```{c++}
+```c++
   Hourglasses.print_all('R');
   // just print one on each line
 
@@ -128,7 +128,7 @@ call print method for each hourglass.
 
 Create a summary of all hourglasses. It's like print_all with names.
 
-```{c++}
+```c++
   Hourglasses.summary();
 ```
 
@@ -136,7 +136,7 @@ Create a summary of all hourglasses. It's like print_all with names.
 
 Get the number of hourglasses.
 
-```{c++}
+```c++
   short count = Hourglasses.count();
 ```
 
@@ -145,7 +145,7 @@ Get the number of hourglasses.
 
 Find the hourglass if by name
 
-```{c++}
+```c++
   short id = Hourglasses.find("clock1");
 ```
 
@@ -155,18 +155,18 @@ A better use is with dynamic names in String object.
 
 Set the output of the print-like functions.
 
-```{c++}
+```c++
   Hourglasses.setOutput(Serial2); // Set output to another Serial
 ```
 
 > Note: create method use this. The new created hourglass will not be updated.
 
-```{c++}
+```c++
   Hourglasses.setOutput(Serial2);
   Hourglasses.create(4);  // 4 hourglasses with Serial2 as output
 ```
 
-```{c++}
+```c++
   Hourglasses.create(4);  // 4 hourglasses with Serial as output
   Hourglasses.setOutput(Serial2);
   // hourglass print-like will output to Serial 2
