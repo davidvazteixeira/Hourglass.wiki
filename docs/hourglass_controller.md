@@ -20,7 +20,7 @@ The above include will instanciate an object for you for easy use:
   HourglassController Hourglasses;
 ```
 
-## Simple case
+## Simplest case
 
 If the project needs 4 hourglasses:
 
