@@ -1,12 +1,12 @@
 # HourglassTools
 
+Optional tools for use with Hourglass, separated in namespaces.
+
 To use the tools, you must include another file:
 
 ```c++
   #include <HourglassTools.h>
 ```
-
-HourglassTools depends on Hourglass and will include that for you, so it's useless to explicitly include both.
 
 The above include will instanciate an object for you for easy use:
 
@@ -23,11 +23,11 @@ Include the "Base" alternative and instanciate yourself:
 ```c++
   #include <HourglassToolsBase.h>
 
-  HourglassTools::Serial hgts;
+  HourglassTools::Serial hgt;
 ```
 
 Now you can use like:
 
 ```c++
-  hgts.reset(Hourglasses);
+  hgt.reset(Hourglasses);
 ```
