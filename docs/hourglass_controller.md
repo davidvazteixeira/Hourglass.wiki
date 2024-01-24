@@ -1,10 +1,10 @@
-## HourglassController
+# HourglassController
 
-### Use case
+## Use case
 
 The primary use of this controller is to centralize all the hourglasses.
 
-### Include
+## Include
 
 To use the controller, you must include another file:
 
@@ -20,7 +20,7 @@ The above include will instanciate an object for you for easy use:
   HourglassController Hourglasses;
 ```
 
-### Simple case
+## Simple case
 
 If the project needs 4 hourglasses:
 
@@ -46,7 +46,7 @@ However, the HourglassController instance 'Hourglasses` has many tools to manage
 
 To simplify the doc, the next sections assumes that you call Hourglasses.create(N), with N at least 1 (default);
 
-### Didn't like the HourglassController instance name?
+## Didn't like the HourglassController instance name?
 
 Include the "Base" alternative and instanciate yourself:
 
