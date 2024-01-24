@@ -1,13 +1,14 @@
 # Simplest Use
 
-You will need 4 things:
+You will need 3 steps:
 
-* Include: `#include <Hourglass.h>`
-* Initialize: `Hourglass hourglass`
-* Sync: `hourglass.sync();`
-* And show: `hourglass.println();`
+1. Include: `#include <Hourglass.h>`
+1. Initialize: `Hourglass hourglass;`
+1. Sync: `hourglass.sync();`
 
-you could check the included `01_Bare.ino` example:
+Then, you can use other hourglass methods to show or get your elapsed time.
+
+You could check the included example `01_Bare.ino`:
 
 ```{c++}
   /* Create one hourglass in the simplest usage */
