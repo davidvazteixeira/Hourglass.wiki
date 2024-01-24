@@ -12,7 +12,7 @@
     1. [Instance name](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_controller#instance-name)
     1. [Methods](https://github.com/davidvazteixeira/Hourglass/wiki/methods_hourglass_controller)
 1. [HourglassTools](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_tools)
-    1. [Serial](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_tools#serial)
+    1. [Serial](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_tools_serial)
         1. [Methods](https://github.com/davidvazteixeira/Hourglass/wiki/methods_hourglass_tools_serial)
     1. [Instance name](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_tools#instance-name)
 1. [HourglassGuard](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_guard)
