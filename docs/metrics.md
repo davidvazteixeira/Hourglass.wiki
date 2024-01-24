@@ -9,16 +9,16 @@ The ESP32 "Blink.ino" compiled is:
   Global variables use 21048 bytes (6%) of dynamic memory, leaving 306632 bytes for local variables. Maximum is 327680 bytes.
 ```
 
-Using `Serial.begin()` and `Serial.prinln()` is
+Using `Serial.begin()` and `Serial.println()` is
 
 ```
   Sketch uses 262217 bytes (20%) of program storage space. Maximum is 1310720 bytes.
   Global variables use 21344 bytes (6%) of dynamic memory, leaving 306336 bytes for local variables. Maximum is 327680 bytes.
 ```
 
-Now, with merged with `01_Bare.ino`, is:
+Now `01_Bare.ino` is:
 ```
-  bBSketch uses 262957 bytes (20%) of program storage space. Maximum is 1310720 bytes.
+  Sketch uses 262957 bytes (20%) of program storage space. Maximum is 1310720 bytes.
   Global variables use 21384 bytes (6%) of dynamic memory, leaving 306296 bytes for local variables. Maximum is 327680 bytes.
 ```
 
