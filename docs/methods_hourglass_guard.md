@@ -1,3 +1,3 @@
-# HourglassController Methods
+# HourglassGuard Methods
 
 **WIP**
