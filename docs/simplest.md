@@ -8,7 +8,7 @@ You will need 3 steps:
 
 Then, you can use other hourglass methods to show or get your elapsed time.
 
-You could check the included example `01_Bare.ino`:
+Check the included example `01_Bare.ino`:
 
 ```c++
   /* Create one hourglass in the simplest usage */
@@ -48,3 +48,5 @@ A hourglass can be named. Some methods optionally use this.
 ```c++
   hourglass.name = "clock";
 ```
+
+[Here you can find all the instance methods.](https://github.com/davidvazteixeira/Hourglass/wiki/methods/hourglass)
