@@ -1,5 +1,7 @@
 # Content
 
+[Home](https://github.com/davidvazteixeira/Hourglass/wiki)
+
 * [Simplest case](https://github.com/davidvazteixeira/Hourglass/wiki/simplest)
 * [Advanced Use](https://github.com/davidvazteixeira/Hourglass/wiki/advanced)
   * [Properties](https://github.com/davidvazteixeira/Hourglass/wiki/advanced)
