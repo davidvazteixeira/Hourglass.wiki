@@ -26,8 +26,8 @@ Remove from memory the hourglass
 Set the name of a hourglass;
 
 ```c++
-  Hourglasses.serName(0, "clock1");
-  Hourglasses.serName(1, "clock2");
+  Hourglasses.setName(0, "clock1");
+  Hourglasses.setName(1, "clock2");
 ```
 
 ## void sync()
