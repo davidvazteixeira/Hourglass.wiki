@@ -1,8 +1,8 @@
-### HourglassTools::Serial
+# HourglassTools
 
-Optional tools for use with Hourglass, separated in namspaces.
+Optional tools for use with Hourglass, separated in namespaces.
 
-### Serial
+# Serial
 
 A debug tool to use with HourglassController.
 

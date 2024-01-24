@@ -1,15 +1,20 @@
-* Simplest case
-* Advanced Use
-  * Properties
-  * Methods
-* HourglassController
-  * Use case
-  * Include
-  * Simplest case
-  * Didn't like the HourglassController instance name?
-  * Methods
-* HourglassTools
-  * Serial
-  * Didn't like the HourglassTools instance name?
-* Metrics
-  * Size
+# Content
+
+* [Simplest case](https://github.com/davidvazteixeira/Hourglass/wiki/simplest)
+* [Advanced Use](https://github.com/davidvazteixeira/Hourglass/wiki/advanced)
+  * [Properties](https://github.com/davidvazteixeira/Hourglass/wiki/advanced)
+  * [Methods](https://github.com/davidvazteixeira/Hourglass/wiki/methods/hourglass)
+* [HourglassController](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_controller)
+  * [Use case](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_controller)
+  * [Include](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_controller)
+  * [Simplest case](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_controller)
+  * [Didn't like the HourglassController instance name?](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_controller)
+  * [Methods](https://github.com/davidvazteixeira/Hourglass/wiki/methods/hourglass_controller)
+* [HourglassTools](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_tools)
+  * [Serial](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_tools)
+    * [Methods](https://github.com/davidvazteixeira/Hourglass/wiki/methods/hourglass_tools/serial)
+  * [Didn't like the HourglassTools instance name?](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_tools)
+* [HourglassTools](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_guard)
+  * [Methods](https://github.com/davidvazteixeira/Hourglass/wiki/methods/hourglass_guard)
+* [Metrics](https://github.com/davidvazteixeira/Hourglass/wiki/metrics)
+  * [Size](https://github.com/davidvazteixeira/Hourglass/wiki/metrics)

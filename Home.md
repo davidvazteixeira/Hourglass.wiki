@@ -1,5 +1,9 @@
 # Hourglass Docs
 
+Here you can find the Hourglass docs.
+
+# Description
+
 An uptime library that do not overlap.
 
 This library was made with two things in mind:
@@ -8,21 +12,10 @@ This library was made with two things in mind:
 * Tools to cover tipical demand, as print and conversions
 * Extra optional tools to easy to create many hourgrasses
 
-
 The time is tracked in seconds (double).
 
-* Simplest case
-* Advanced Use
-  * Properties
-  * Methods
-* HourglassController
-  * Use case
-  * Include
-  * Simplest case
-  * Didn't like the HourglassController instance name?
-  * Methods
-* HourglassTools
-  * Serial
-  * Didn't like the HourglassTools instance name?
-* Metrics
-  * Size
+---
+
+Check the [simplest case of use](https://github.com/davidvazteixeira/Hourglass/wiki/simplest).
+
+Check the sidebar for more contents.

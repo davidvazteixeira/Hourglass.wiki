@@ -1,4 +1,6 @@
-### void reset(HourglassController &controller)
+# HourglassTools Methods
+
+## void reset(HourglassController &controller)
 
 A tool to use in serialEvent or inside a test with Serial.availble.
 

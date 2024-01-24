@@ -1,17 +1,23 @@
 # Advanced Usage
 
-You can use these methods in hourglass objects. For simplicity, the text is based on this instatiation:
+* You can create and control your hourglasses manually, but there's a special class to to this: `HourglasController.`
+* You can create some tools, but first check the `HourglassTools` namespace.
+* You can create some logic round your hourglass, but check the `HourglassGuard` class!
 
-```{c++}
-  Hourglass hourglass;
-```
+## HourglasController
 
-## Hourglass properties
+Many hourglasses? You need a controller for them.
 
-### String name
+[Check it](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_controller)
 
-A hourglass can be named. Some methods optionally use this.
+## HourglassTools
 
-```{c++}
-  hourglass.name = "clock";
-```
+Some tools to debug or use in your application.
+
+[Check it](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_tools)
+
+## HourglassGuard
+
+Creating logic for your hourglasses? The HourglassGuard can call functions for you.
+
+[Check it](https://github.com/davidvazteixeira/Hourglass/wiki/hourglass_guard)

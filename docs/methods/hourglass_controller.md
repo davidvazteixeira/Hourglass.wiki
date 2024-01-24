@@ -1,4 +1,6 @@
-### HourglassController: void create(short num = 1)
+# HourglassController Methods
+
+## void create(short num = 1)
 
 Creates a hourglass (default is 1). Each hourglass has an ID.
 
@@ -9,7 +11,7 @@ Creates a hourglass (default is 1). Each hourglass has an ID.
 
 > Note: It's a dynamic creation! Take care with memory.
 
-### HourglassController: void remove(short id)
+## void remove(short id)
 
 Remove from memory the hourglass
 
@@ -19,7 +21,7 @@ Remove from memory the hourglass
 
 > Note: IDs are the position of the hourglass in a list. Removing will update the IDs.
 
-### HourglassController: void setName(short id, String name)
+## void setName(short id, String name)
 
 Set the name of a hourglass;
 
@@ -28,7 +30,7 @@ Set the name of a hourglass;
   Hourglasses.serName(1, "clock2");
 ```
 
-### HourglassController: void sync()
+## void sync()
 
 Sync all hourglasses in a row.
 
@@ -52,7 +54,7 @@ It's the same as, without the controller:
   }
 ```
 
-### HourglassController: double elapsed(short id)
+## double elapsed(short id)
 
 Get the elapsed time of a hourglass.
 
@@ -60,7 +62,7 @@ Get the elapsed time of a hourglass.
   double value = Hourglasses.elapsed(0); // get the first hourglass seconds
 ```
 
-### HourglassController: void reset(short id, double value = 0.0)
+## void reset(short id, double value = 0.0)
 
 Reset time by id. Default is zero.
 
@@ -68,7 +70,7 @@ Reset time by id. Default is zero.
   Hourglasses.reset(0, 10);   // reset hourglass 0 to 10 seconds
 ```
 
-### HourglassController: void reset(String name, double value = 0.0)
+## void reset(String name, double value = 0.0)
 
 Reset time by name. Default is zero.
 
@@ -76,7 +78,7 @@ Reset time by name. Default is zero.
   Hourglasses.reset("clock1", 10); // reset hourglass "clock1" to 10 seconds
 ```
 
-### HourglassController: void reset_all(double value = 0.0)
+## void reset_all(double value = 0.0)
 
 Set all hourglasses to some value. Default is zero
 
@@ -84,7 +86,7 @@ Set all hourglasses to some value. Default is zero
   Hourglasses.reset_all(10); // reset hourglasses 10 seconds
 ```
 
-### HourglassController: void print(short id, char unit = 's')
+## void print(short id, char unit = 's')
 
 print by id.
 
@@ -92,11 +94,11 @@ print by id.
   Hourglasses.print(0);
 ```
 
-### HourglassController: void println(short id, char unit = 's')
+## void println(short id, char unit = 's')
 
 Just call print with a newline. Check print method.
 
-### HourglassController: void print(String name, char unit = 's')
+## void print(String name, char unit = 's')
 
 print by name.
 
@@ -104,11 +106,11 @@ print by name.
   Hourglasses.print("clock1");
 ```
 
-### HourglassController: void println(String name, char unit = 's')
+## void println(String name, char unit = 's')
 
 Just call print with a newline. Check print method.
 
-### HourglassController: void print_all(char line = 'C')
+## void print_all(char line = 'C')
 
 print all hourglasses in columns (default) or in rows.
 
@@ -122,7 +124,7 @@ call print method for each hourglass.
   // all in one line, separated with spaced pipes: " | "
 ```
 
-### HourglassController: void summary()
+## void summary()
 
 Create a summary of all hourglasses. It's like print_all with names.
 
@@ -130,7 +132,7 @@ Create a summary of all hourglasses. It's like print_all with names.
   Hourglasses.summary();
 ```
 
-### HourglassController: short count()
+## short count()
 
 Get the number of hourglasses.
 
@@ -139,7 +141,7 @@ Get the number of hourglasses.
 ```
 
 
-### HourglassController: short find(String name)
+## short find(String name)
 
 Find the hourglass if by name
 
@@ -149,7 +151,7 @@ Find the hourglass if by name
 
 A better use is with dynamic names in String object.
 
-### HourglassController: void setOutput(Stream &stream)
+## void setOutput(Stream &stream)
 
 Set the output of the print-like functions.
 

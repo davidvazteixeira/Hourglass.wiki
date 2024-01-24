@@ -1,4 +1,4 @@
-## HourglassTools
+# HourglassTools
 
 To use the tools, you must include another file:
 
@@ -14,7 +14,7 @@ The above include will instanciate an object for you for easy use:
   HourglassTools::Serial HourglassSerial;
 ```
 
-### Didn't like the HourglassTools instance name?
+## Didn't like the HourglassTools instance name?
 
 Include the "Base" alternative and instanciate yourself:
 

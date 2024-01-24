@@ -39,3 +39,11 @@ The method `println()` is one of the extra tools of this library. If you want to
 ```
 
 `elapsed()` method has an optional argument to select the unit output, in minutes, hours or days;
+
+## String name
+
+A hourglass can be named. Some methods optionally use this.
+
+```{c++}
+  hourglass.name = "clock";
+```

@@ -1,6 +1,6 @@
-## Hourglass methods
+# Hourglass Methods
 
-### void sync()
+## void sync()
 
 The most important method of the lib. It syncs the time using the Arduino STD lib micros().
 
@@ -10,7 +10,8 @@ The most important method of the lib. It syncs the time using the Arduino STD li
 
 Call this just before any other methods or, in fast loops, just at the beginning.
 
-### double elapsed(char unit)
+
+## double elapsed(char unit)
 
 Get the elapsed time. Default is seconds.
 
@@ -21,7 +22,8 @@ Get the elapsed time. Default is seconds.
   double days = hourglass.elapsed('d');
 ```
 
-### void reset(double value = 0.0, char unit = 's')
+
+## void reset(double value = 0.0, char unit = 's')
 
 Reset (or set) the time. Default is zero.
 
@@ -43,7 +45,8 @@ For a total customization, just do a time calculation using the defined macros:
   hourglass.reset(1*DAY + 2*HOUR + 30*MINUTE + 10);
 ```
 
-### void setOutput(Stream &stream)
+
+## void setOutput(Stream &stream)
 
 The default stream to be used in the print like methods. The default stream is Serial. Don't need to call this method in this case.
 
@@ -54,7 +57,8 @@ The default stream to be used in the print like methods. The default stream is S
 
 Now, any print-like method will use my_output string and not Serial.
 
-### void print(char unit = 's')
+
+## void print(char unit = 's')
 
 Tool to print the values with unit to stream.
 
@@ -71,12 +75,13 @@ print method has a special auto unit that selects the best representative unit f
   hourglass.print('a'); // select the best unit based on the value.
 ```
 
-### void println(char unit = 's')
+
+## void println(char unit = 's')
 
 Just call print with a newline. See print method.
 
 
-### void timestamp()
+## void timestamp()
 
 Print the value in a timestamp format.
 
@@ -89,11 +94,13 @@ Print the value in a timestamp format.
 * Example 2:
     * Value 86584 seconds is equal  1 day, **0 hours**, 3 minutes and 4 seconds. The timestamp will output "1d3m4s"
 
-### void timestampln()
+
+## void timestampln()
 
 Just call timestamp with a newline. See timestamp method.
 
-### void info(char unit = 's')
+
+## void info(char unit = 's')
 
 Info method prints the name with time. Or just the time when hourglass do not has a name.
 
@@ -109,6 +116,7 @@ Example: With a named hourglass "clock", the output should be:
   clock: 10s
 ```
 
-### void infoln(char unit = 's')
+
+## void infoln(char unit = 's')
 
 Just call info with a newline. See info method.
