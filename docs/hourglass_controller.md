@@ -46,7 +46,9 @@ However, the HourglassController instance 'Hourglasses` has many tools to manage
 
 To simplify the doc, the next sections assumes that you call Hourglasses.create(N), with N at least 1 (default);
 
-## Didn't like the HourglassController instance name?
+## Instance Name
+
+Didn't like the HourglassController instance name?
 
 Include the "Base" alternative and instanciate yourself:
 

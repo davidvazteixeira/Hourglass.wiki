@@ -14,7 +14,9 @@ The above include will instanciate an object for you for easy use:
   HourglassTools::Serial HourglassSerial;
 ```
 
-## Didn't like the HourglassTools instance name?
+## Instance Name
+
+Didn't like the HourglassTools instance name?
 
 Include the "Base" alternative and instanciate yourself:
 
