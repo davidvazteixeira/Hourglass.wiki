@@ -1,4 +1,4 @@
-# HourglassTools Methods
+# HourglassTools::Serial Methods
 
 ## void reset(HourglassController &controller)
 
